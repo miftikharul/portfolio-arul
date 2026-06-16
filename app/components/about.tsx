@@ -20,7 +20,7 @@ export default function About() {
           <div className="relative group">
             <div className="relative z-10 w-full aspect-square rounded-[2rem] overflow-hidden border border-white/10 shadow-2xl">
              <img 
-                  src="/foto4.jpeg" 
+                  src="/foto4.jpg" 
                   alt="Muhammad Iftikharul Ramadhan"
                   className="w-full h-full object-cover grayscale group-hover:grayscale-0 transition duration-500"
                 />
