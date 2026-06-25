@@ -17,16 +17,54 @@ export default function About() {
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
           {/* Left Side: Profile Image */}
-          <div className="relative group">
-            <div className="relative z-10 w-full aspect-square rounded-[2rem] overflow-hidden border border-white/10 shadow-2xl">
-             <img 
-                  src="/foto4.jpg" 
-                  alt="Muhammad Iftikharul Ramadhan"
-                  className="w-full h-full object-cover grayscale group-hover:grayscale-0 transition duration-500"
-                />
-            </div>
-            <div className="absolute -bottom-4 -left-4 w-full h-full border-2 border-blue-500/30 rounded-[2rem] -z-10 group-hover:translate-x-2 group-hover:translate-y-2 transition-transform duration-500"></div>
-          </div>
+          {/* Left Side: System Architecture Flow */}
+<div className="relative w-full bg-[#0b0f19]/40 border border-white/10 rounded-3xl p-8 flex flex-col justify-center space-y-6 shadow-2xl min-h-[420px] overflow-hidden">
+  {/* Ambient background glow */}
+  <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-64 h-64 bg-blue-500/5 rounded-full blur-[80px] -z-10"></div>
+
+  {/* Row 1: Frontend Client */}
+  <div className="flex items-center space-x-4 p-4 bg-[#0d1321] border border-white/5 rounded-2xl hover:border-blue-500/30 transition-colors group">
+    <div className="w-12 h-12 rounded-xl bg-blue-500/10 flex items-center justify-center text-xl group-hover:scale-110 transition-transform">
+      💻
+    </div>
+    <div>
+      <h4 className="text-white font-semibold text-sm tracking-wide">Client / UI Layer</h4>
+      <p className="text-gray-500 text-xs mt-0.5">Next.js & Tailwind CSS • Responsive Interface</p>
+    </div>
+  </div>
+
+  {/* Connector Arrow 1 */}
+  <div className="flex justify-center my-[-8px]">
+    <div className="h-8 w-[2px] bg-gradient-to-b from-blue-500/50 to-purple-500/50 animate-pulse"></div>
+  </div>
+
+  {/* Row 2: API Gateway / Backend */}
+  <div className="flex items-center space-x-4 p-4 bg-[#0d1321] border border-white/5 rounded-2xl hover:border-purple-500/30 transition-colors group">
+    <div className="w-12 h-12 rounded-xl bg-purple-500/10 flex items-center justify-center text-xl group-hover:scale-110 transition-transform">
+      ⚙️
+    </div>
+    <div>
+      <h4 className="text-white font-semibold text-sm tracking-wide">RESTful API Layer</h4>
+      <p className="text-gray-500 text-xs mt-0.5">Laravel Framework • Secure Request Handling</p>
+    </div>
+  </div>
+
+  {/* Connector Arrow 2 */}
+  <div className="flex justify-center my-[-8px]">
+    <div className="h-8 w-[2px] bg-gradient-to-b from-purple-500/50 to-cyan-500/50 animate-pulse"></div>
+  </div>
+
+  {/* Row 3: Database Storage */}
+  <div className="flex items-center space-x-4 p-4 bg-[#0d1321] border border-white/5 rounded-2xl hover:border-cyan-500/30 transition-colors group">
+    <div className="w-12 h-12 rounded-xl bg-cyan-500/10 flex items-center justify-center text-xl group-hover:scale-110 transition-transform">
+      🗄️
+    </div>
+    <div>
+      <h4 className="text-white font-semibold text-sm tracking-wide">Data Store</h4>
+      <p className="text-gray-500 text-xs mt-0.5">MySQL • Optimized Queries & Indexing</p>
+    </div>
+  </div>
+</div>
 
           {/* Right Side: Professional Content from CV */}
           <div className="space-y-6">
