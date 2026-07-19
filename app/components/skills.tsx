@@ -6,19 +6,19 @@ const skillCategories = [
   {
     title: "Frontend & Design",
     skills: [
-      { name: "Next.js & React", level: "90%" },
-      { name: "Tailwind CSS", level: "92%" },
-      { name: "Figma (UI/UX)", level: "88%" },
-      { name: "HTML & Javascript", level: "90%" },
+      { name: "Next.js & React", level: "60%" },
+      { name: "Tailwind CSS", level: "60%" },
+      { name: "Figma (UI/UX)", level: "60%" },
+      { name: "HTML & Javascript", level: "60%" },
     ],
   },
   {
     title: "Backend & Tools",
     skills: [
-      { name: "Laravel (PHP)", level: "92%" },
-      { name: "MySQL & PostgreSQL", level: "85%" },
-      { name: "GitHub / Version Control", level: "88%" },
-      { name: "RESTful API Development", level: "85%" },
+      { name: "Laravel (PHP)", level: "50%" },
+      { name: "MySQL & PostgreSQL", level: "50%" },
+      { name: "GitHub / Version Control", level: "50%" },
+      { name: "RESTful API Development", level: "50%" },
     ],
   },
 ];

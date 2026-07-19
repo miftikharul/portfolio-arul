@@ -64,7 +64,7 @@ export default function About() {
       <p className="text-gray-500 text-xs mt-0.5">MySQL • Optimized Queries & Indexing</p>
     </div>
   </div>
-</div>
+</div>  
 
           {/* Right Side: Professional Content from CV */}
           <div className="space-y-6">
