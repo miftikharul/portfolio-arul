@@ -55,6 +55,7 @@ export const projectData: Project[] = [
     cat: "Development",
     desc: "Full-stack e-commerce application featuring product management, shopping cart, order processing, admin functionality, and shipping integration.",
     tech: ["Next.js", "React", "Express.js", "Prisma", "PostgreSQL"],
+    img: "/mendadak.png",
     github: "https://github.com/miftikharul/Ecommerce-MendadakOutdoor",
   },
   {
