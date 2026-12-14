@@ -58,26 +58,5 @@ export const projectData: Project[] = [
     img: "/mendadak.png",
     github: "https://github.com/miftikharul/Ecommerce-MendadakOutdoor",
   },
-  {
-    title: "Playwright Automation Testing",
-    cat: "QA",
-    desc: "Automated web application testing on AutomationExercise using Playwright and TypeScript, covering authentication, product features, and shopping cart. Successfully executed 19 tests in Chromium.",
-    tech: [
-      "Playwright",
-      "TypeScript",
-      "Page Object Model",
-      "GitHub Actions",
-    ],
-  },
-  {
-    title: "Manual QA Testing Portfolio",
-    cat: "QA",
-    desc: "Hands-on manual testing practice covering job search and filtering, movie information, website functionality, test case documentation, test execution, and bug reporting.",
-    tech: [
-      "Manual Testing",
-      "Functional Testing",
-      "Test Cases",
-      "Bug Reporting",
-    ],
-  },
+
 ];
